@@ -1,38 +1,139 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  font-family:"Poppins",sans-serif;
+  background:
+  radial-gradient(circle at top,#0f172a,#020617),
+  url("https://www.transparenttextures.com/patterns/stardust.png");
+  color:#e2e8f0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app{
+  padding:40px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.header{
+  text-align:center;
+  margin-bottom:40px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.logo-container{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
 }
 
-.App-link {
-  color: #61dafb;
+.robot-icon{
+  font-size:50px;
+  color:#22d3ee;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.logo{
+  font-size:50px;
+  font-weight:700;
+  background:linear-gradient(90deg,#22d3ee,#a855f7,#f472b6);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.header p{
+  color:#94a3b8;
+}
+
+.typing{
+  margin-top:10px;
+  color:#22d3ee;
+  font-size:18px;
+}
+
+.search{
+  margin-top:20px;
+  padding:14px 22px;
+  border-radius:30px;
+  border:none;
+  width:320px;
+  font-size:16px;
+  background:#1e293b;
+  color:white;
+}
+
+.analytics{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  margin-bottom:30px;
+}
+
+.stat{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  padding:20px 40px;
+  border-radius:15px;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.stat h2{
+  color:#22d3ee;
+  margin:0;
+}
+
+.card-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,0.08);
+  padding:25px;
+  border-radius:18px;
+  transition:0.35s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  border:1px solid #a855f7;
+  box-shadow:0 10px 40px rgba(168,85,247,0.3);
+}
+
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.card h2{
+  color:#f1f5f9;
+}
+
+.card span{
+  color:#22d3ee;
+  font-weight:600;
+}
+
+.hook{
+  color:#cbd5f5;
+}
+
+.angle{
+  color:#94a3b8;
+}
+
+.tag{
+  background:#a855f7;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  margin-right:6px;
+  color:white;
+}
+
+.fav-btn{
+  background:none;
+  border:none;
+  font-size:24px;
+  cursor:pointer;
+  color:#facc15;
 }
